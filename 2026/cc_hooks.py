@@ -739,7 +739,7 @@ end
     },
     'ROOT': {
         # Cling needs to know about different sysroot
-        'configopts': ("-DDEFAULT_SYSROOT=$EPREFIX", PREPEND),
+        'configopts': ("-DDEFAULT_SYSROOT=$EPREFIX -DCMAKE_SYSROOT=$EPREFIX", PREPEND),
     },
     'Rust': {
         'prebuildopts': ("for f in config.toml bootstrap.toml; do [ -f \"$f\" ] && sed -i 's/\\(ninja.*=.*\\)false/\\1true/' \"$f\"; done; export EASYBUILD_SYSROOT=$EPREFIX && ", PREPEND),
