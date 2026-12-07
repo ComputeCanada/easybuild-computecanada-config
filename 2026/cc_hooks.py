@@ -295,6 +295,7 @@ dep_transforms_2026 = {
     'CMake': DepRule(new_version='4.4.2', match_toolchain=SYSTEM),
     'Eigen': DepRule(new_version='5.0.1', match_toolchain=GCCCORE153),
     'GEOS': DepRule(new_version='3.14.1', match_toolchain=GCCCORE153),
+    'Go': DepRule(new_version='1.26.10', match_toolchain=SYSTEM),
     'Java': DepRule(new_version='25', match_toolchain=SYSTEM),
     'JasPer': DepRule(new_version='4.2.9', match_toolchain=GCCCORE153),
     'libaec': DepRule(new_version='1.1.7', match_toolchain=GCCCORE153),
