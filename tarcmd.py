@@ -25,6 +25,9 @@ if __name__ == "__main__":
     if os.path.exists(os.path.join(bwrap_installpath, 'containers')):
         tar_cmd.extend([tarball, '--owner=libuser-containers', f'--directory={bwrap_installpath}',
                         'modules', 'containers'])
+    elif os.path.exists(os.path.join(bwrap_installpath, 'data')):
+        tar_cmd.extend([tarball, '--owner=libuser', f'--directory={bwrap_installpath}',
+                        'modules', 'data'])
     else:
         tar_cmd.extend([tarball, '--owner=libuser', f'--directory={bwrap_installpath}',
                         'modules', 'software'])
